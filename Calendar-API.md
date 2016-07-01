@@ -10,4 +10,4 @@
 |/cal/events/update|POST|`id` - id of event;<br> `task` - Text of current event;<br> `date` - Date of the event in `YYYY-MM-DD` format;<br> `time` (optional) - Event time in `hh:mm:ss.sss` format | Updates event based on `id`
 |/cal/events/delete|POST| `id` - id of event | Removes event based on `id`|
 
-👍 Hopefully I've written this out clearly and you'll understand most of it.
+👍 Hopefully I've written this out clearly and you'll understand most of it. Also please write down all the /w API into "Issues" section of repository
